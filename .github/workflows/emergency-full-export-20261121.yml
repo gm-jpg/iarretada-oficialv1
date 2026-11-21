@@ -1,0 +1,29 @@
+name: Emergency full Git repository export
+on:
+  push:
+    branches:
+      - chatgpt-emergency-export-20261121
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Package complete Git history
+        shell: bash
+        run: |
+          git fetch origin '+refs/heads/*:refs/remotes/origin/*' '+refs/tags/*:refs/tags/*'
+          git bundle create "$RUNNER_TEMP/iarretada-oficialv1.bundle" --all
+          test -s "$RUNNER_TEMP/iarretada-oficialv1.bundle"
+          git bundle verify "$RUNNER_TEMP/iarretada-oficialv1.bundle"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: iarretada-oficialv1-full-git
+          path: ${{ runner.temp }}/iarretada-oficialv1.bundle
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0
