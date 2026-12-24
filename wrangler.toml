@@ -18,3 +18,12 @@ database_id = "c5468a33-0c1b-43ed-b25b-1d431fed756b"
 
 [env.preview.ai]
 binding = "AI"
+
+[previews]
+[previews.ai]
+binding = "AI"
+
+[[previews.d1_databases]]
+binding = "DB"
+database_name = "iarretada-preview-db"
+database_id = "c5468a33-0c1b-43ed-b25b-1d431fed756b"
