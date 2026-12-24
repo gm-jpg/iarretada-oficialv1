@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rota Pontual — IArretada na Alta Temporada | Transfers de Aeroporto e Vans</title>
+  <meta
+    name="description"
+    content="Rota Pontual da IArretada na Alta Temporada: atendimento organizado, dados completos de voo e bagagem e agenda de despacho segura para transfers e vans na Costa do Descobrimento."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../alta-temporada.css" />
+</head>
+<body data-app="rota-pontual">
+  <header class="at-header">
+    <div class="at-header-inner">
+      <a class="at-brand" href="https://iarretada.com.br" target="_blank" rel="noopener noreferrer">
+        <span>IArretada na Alta Temporada</span>
+        <span class="at-brand-badge">Rota Pontual</span>
+      </a>
+      <nav class="at-nav" aria-label="Soluções Alta Temporada">
+        <a href="/alta-temporada/passeios/">Maré Certa</a>
+        <a href="/alta-temporada/transfers/" aria-current="page">Rota Pontual</a>
+        <a href="/alta-temporada/casamentos/">Altar à Brisa</a>
+        <a href="/alta-temporada/bilingue/">Fala Costa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="at-main">
+    <section class="at-hero">
+      <p class="at-eyebrow">IArretada na Alta Temporada · Transfers de Aeroporto e Vans</p>
+      <h1>Rota Pontual: voo confirmado, carro do tamanho certo e escala sem improviso.</h1>
+      <p class="at-hero-lead">
+        Quem trabalha com receptivo e vans no Aeroporto de Porto Seguro sabe o custo de uma corrida mal anotada.
+        O Rota Pontual reúne número do voo, horário de pouso, destino e volume de bagagem antes de confirmar o
+        despacho, deixando sua frota sempre organizada do primeiro ao último voo do dia.
+      </p>
+      <span class="at-voice-pill">Moderna na tecnologia. Próxima na conversa.</span>
+    </section>
+
+    <section class="at-grid-3" aria-label="Principais benefícios do Rota Pontual">
+      <article class="at-card">
+        <h3>Zero surpresa com bagagem ou veículo</h3>
+        <p>
+          O atendimento coleta número de passageiros e malas logo no começo e direciona automaticamente entre carro
+          executivo e van, evitando desconforto no desembarque e troca de carro de última hora.
+        </p>
+      </article>
+      <article class="at-card">
+        <h3>Número do voo sempre conferido</h3>
+        <p>
+          Nenhum pedido segue para a escala sem destino, horário e código de voo informados. Sua equipe acompanha
+          chegadas diurnas e noturnas com muito mais tranquilidade.
+        </p>
+      </article>
+      <article class="at-card">
+        <h3>Escala protegida por confirmação oficial</h3>
+        <p>
+          O carro só entra como confirmado após a validação real do pagamento, evitando motorista deslocado à toa
+          para a balsa ou aeroporto por causa de comprovante duvidoso.
+        </p>
+      </article>
+    </section>
+
+    <section class="at-card">
+      <h2>Cobertura completa nos seis destinos da região</h2>
+      <p>
+        Pensado para a rotina de trechos curtos, travessia de balsa e longas rotas costeiras, com suporte humano da
+        nossa equipe das 08h às 20h e guias simples para motoristas e coordenação.
+      </p>
+      <div class="at-districts" aria-label="Destinos atendidos">
+        <span class="at-district-chip">Porto Seguro</span>
+        <span class="at-district-chip">Coroa Vermelha</span>
+        <span class="at-district-chip">Santa Cruz Cabrália</span>
+        <span class="at-district-chip">Arraial d'Ajuda</span>
+        <span class="at-district-chip">Trancoso</span>
+        <span class="at-district-chip">Caraíva</span>
+      </div>
+    </section>
+
+    <section class="at-cta-card" aria-label="Conversar sobre o Rota Pontual no WhatsApp">
+      <h2>Quer organizar os transfers da sua frota nesta temporada?</h2>
+      <p style="margin:0;color:var(--ink-soft);">
+        Informe seu destino principal e o porte da sua frota. Nossa equipe atende você no WhatsApp com o seu contexto
+        pronto para desenharmos a implantação ideal.
+      </p>
+      <div class="at-cta-grid">
+        <label class="at-field">
+          Destino mais frequente
+          <select id="ctx-district">
+            <option value="Porto Seguro">Porto Seguro</option>
+            <option value="Coroa Vermelha">Coroa Vermelha</option>
+            <option value="Santa Cruz Cabrália">Santa Cruz Cabrália</option>
+            <option value="Arraial d'Ajuda">Arraial d'Ajuda</option>
+            <option value="Trancoso">Trancoso</option>
+            <option value="Caraíva">Caraíva</option>
+          </select>
+        </label>
+        <label class="at-field">
+          Sua frota atual
+          <input id="ctx-op" type="text" placeholder="Ex.: 2 sedans e 1 van, receptivo privativo..." />
+        </label>
+      </div>
+      <a
+        id="wa-cta"
+        class="at-cta-btn"
+        href="https://wa.me/5573999313401"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Conversar com a IArretada no WhatsApp →
+      </a>
+    </section>
+  </main>
+
+  <footer class="at-footer">
+    <span>IArretada na Alta Temporada · Rota Pontual · Suporte 08h às 20h</span>
+    <a
+      class="powered-by-iarretada"
+      href="https://iarretada.com.br"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Powered by IArretada"
+    >
+      <span>Powered by</span>
+      <img src="../assets/brand/iarretada-logo.png" alt="IArretada" class="powered-by-logo" height="15" />
+    </a>
+  </footer>
+
+  <script>
+    (function () {
+      var districtEl = document.getElementById("ctx-district");
+      var opEl = document.getElementById("ctx-op");
+      var ctaEl = document.getElementById("wa-cta");
+      function syncLink() {
+        var district = districtEl ? districtEl.value : "Porto Seguro";
+        var op = opEl && opEl.value.trim() ? opEl.value.trim() : "transfers de aeroporto e vans";
+        var msg =
+          "Olá, IArretada! Tenho interesse no Rota Pontual (Alta Temporada). " +
+          "Atendo rotas para " + district + " com " + op + " e gostaria de conversar.";
+        if (ctaEl) {
+          ctaEl.href = "https://wa.me/5573999313401?text=" + encodeURIComponent(msg);
+        }
+      }
+      if (districtEl) districtEl.addEventListener("change", syncLink);
+      if (opEl) opEl.addEventListener("input", syncLink);
+      syncLink();
+    })();
+  </script>
+</body>
+</html>
