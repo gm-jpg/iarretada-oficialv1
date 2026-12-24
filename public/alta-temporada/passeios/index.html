@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maré Certa — IArretada na Alta Temporada | Passeios, Escunas e Quadriciclo</title>
+  <meta
+    name="description"
+    content="Maré Certa da IArretada na Alta Temporada: atendimento ágil, reservas organizadas e embarques seguros para passeios, escunas e quadriciclo na Costa do Descobrimento."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../alta-temporada.css" />
+</head>
+<body data-app="mare-certa">
+  <header class="at-header">
+    <div class="at-header-inner">
+      <a class="at-brand" href="https://iarretada.com.br" target="_blank" rel="noopener noreferrer">
+        <span>IArretada na Alta Temporada</span>
+        <span class="at-brand-badge">Maré Certa</span>
+      </a>
+      <nav class="at-nav" aria-label="Soluções Alta Temporada">
+        <a href="/alta-temporada/passeios/" aria-current="page">Maré Certa</a>
+        <a href="/alta-temporada/transfers/">Rota Pontual</a>
+        <a href="/alta-temporada/casamentos/">Altar à Brisa</a>
+        <a href="/alta-temporada/bilingue/">Fala Costa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="at-main">
+    <section class="at-hero">
+      <p class="at-eyebrow">IArretada na Alta Temporada · Passeios, Escunas e Quadriciclo</p>
+      <h1>Maré Certa: menos fila no WhatsApp, mais embarques confirmados no píer.</h1>
+      <p class="at-hero-lead">
+        Na alta temporada, cada minuto sem resposta faz o turista fechar com a concorrência. O Maré Certa acolhe quem
+        chama para escuna, lancha, mergulho ou quadriciclo, informa disponibilidade atualizada pela sua equipe e só
+        confirma a vaga quando o pagamento é validado de forma oficial.
+      </p>
+      <span class="at-voice-pill">Moderna na tecnologia. Próxima na conversa.</span>
+    </section>
+
+    <section class="at-grid-3" aria-label="Principais benefícios do Maré Certa">
+      <article class="at-card">
+        <h3>Resposta imediata no pico do dia</h3>
+        <p>
+          Enquanto sua equipe organiza o embarque no píer, novos viajantes recebem informações claras sobre roteiros,
+          horários e regras de crianças sem ficar esperando horas por retorno.
+        </p>
+      </article>
+      <article class="at-card">
+        <h3>Reserva protegida contra comprovante falso</h3>
+        <p>
+          Nada de liberar lugar na escuna ou no quadriciclo apenas por uma imagem no chat. A vaga só entra na lista
+          confirmada depois da validação automática do pagamento, trazendo paz para o seu caixa.
+        </p>
+      </article>
+      <article class="at-card">
+        <h3>Controle em um minuto na mudança de maré</h3>
+        <p>
+          Virou o tempo ou lotou a saída da manhã? Sua equipe pausa ou ajusta a disponibilidade em instantes, e todos
+          os próximos atendimentos já seguem a orientação atualizada.
+        </p>
+      </article>
+    </section>
+
+    <section class="at-card">
+      <h2>Feito para toda a Costa do Descobrimento</h2>
+      <p>
+        Atendimento alinhado à realidade local, acompanhamento próximo da nossa equipe das 08h às 20h e material
+        pronto para treinar recepção e vendedores em português simples.
+      </p>
+      <div class="at-districts" aria-label="Destinos atendidos">
+        <span class="at-district-chip">Porto Seguro</span>
+        <span class="at-district-chip">Coroa Vermelha</span>
+        <span class="at-district-chip">Santa Cruz Cabrália</span>
+        <span class="at-district-chip">Arraial d'Ajuda</span>
+        <span class="at-district-chip">Trancoso</span>
+        <span class="at-district-chip">Caraíva</span>
+      </div>
+    </section>
+
+    <section class="at-cta-card" aria-label="Conversar sobre o Maré Certa no WhatsApp">
+      <h2>Quer ver o Maré Certa funcionando na sua operação?</h2>
+      <p style="margin:0;color:var(--ink-soft);">
+        Conte onde você atua e qual é o seu foco principal. Nossa equipe continua a conversa direto no WhatsApp com o
+        seu contexto já preparado, sem robô frio e sem promessas genéricas.
+      </p>
+      <div class="at-cta-grid">
+        <label class="at-field">
+          Seu destino principal
+          <select id="ctx-district">
+            <option value="Porto Seguro">Porto Seguro</option>
+            <option value="Coroa Vermelha">Coroa Vermelha</option>
+            <option value="Santa Cruz Cabrália">Santa Cruz Cabrália</option>
+            <option value="Arraial d'Ajuda">Arraial d'Ajuda</option>
+            <option value="Trancoso">Trancoso</option>
+            <option value="Caraíva">Caraíva</option>
+          </select>
+        </label>
+        <label class="at-field">
+          Tipo de operação
+          <input id="ctx-op" type="text" placeholder="Ex.: Escuna, lancha privativa, quadriciclo..." />
+        </label>
+      </div>
+      <a
+        id="wa-cta"
+        class="at-cta-btn"
+        href="https://wa.me/5573999313401"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Conversar com a IArretada no WhatsApp →
+      </a>
+    </section>
+  </main>
+
+  <footer class="at-footer">
+    <span>IArretada na Alta Temporada · Maré Certa · Suporte 08h às 20h</span>
+    <a
+      class="powered-by-iarretada"
+      href="https://iarretada.com.br"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Powered by IArretada"
+    >
+      <span>Powered by</span>
+      <img src="../assets/brand/iarretada-logo.png" alt="IArretada" class="powered-by-logo" height="15" />
+    </a>
+  </footer>
+
+  <script>
+    (function () {
+      var districtEl = document.getElementById("ctx-district");
+      var opEl = document.getElementById("ctx-op");
+      var ctaEl = document.getElementById("wa-cta");
+      function syncLink() {
+        var district = districtEl ? districtEl.value : "Porto Seguro";
+        var op = opEl && opEl.value.trim() ? opEl.value.trim() : "passeios e escunas";
+        var msg =
+          "Olá, IArretada! Tenho interesse no Maré Certa (Alta Temporada). " +
+          "Atuo em " + district + " com " + op + " e gostaria de conversar sobre como implantar.";
+        if (ctaEl) {
+          ctaEl.href = "https://wa.me/5573999313401?text=" + encodeURIComponent(msg);
+        }
+      }
+      if (districtEl) districtEl.addEventListener("change", syncLink);
+      if (opEl) opEl.addEventListener("input", syncLink);
+      syncLink();
+    })();
+  </script>
+</body>
+</html>

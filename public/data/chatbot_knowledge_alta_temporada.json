@@ -1,0 +1,102 @@
+{
+  "section": "IArretada na Alta Temporada",
+  "brand_voice": "Moderna na tecnologia. Próxima na conversa.",
+  "region": "Costa do Descobrimento (BA)",
+  "covered_districts": [
+    "Porto Seguro",
+    "Coroa Vermelha",
+    "Santa Cruz Cabrália",
+    "Arraial d'Ajuda",
+    "Trancoso",
+    "Caraíva"
+  ],
+  "support_window": "08h às 20h",
+  "commercial_handoff": {
+    "channel": "WhatsApp",
+    "whatsapp_number": "5573999313401",
+    "url_template": "https://wa.me/5573999313401?text={encoded_context}",
+    "instruction": "Quando o visitante perguntar sobre valores, condições comerciais, prazos de implantação ou quiser contratar, responda de forma acolhedora que as condições são apresentadas sob medida conforme a operação e direcione para o WhatsApp oficial da IArretada levando o contexto da conversa (solução de interesse, destino e tipo de negócio)."
+  },
+  "guardrails": [
+    "Nunca informar valores, tabelas de preço, mensalidades ou percentuais no atendimento público.",
+    "Nunca revelar arquitetura interna, ferramentas de bastidores, provedores, integrações técnicas ou trechos de código.",
+    "Manter tom humano, caloroso, direto e sem jargão técnico: Moderna na tecnologia. Próxima na conversa.",
+    "Sempre direcionar interesse comercial para o WhatsApp da equipe levando o contexto do visitante."
+  ],
+  "solutions": [
+    {
+      "id": "mare-certa",
+      "name": "Maré Certa",
+      "category": "Passeios, escunas e quadriciclo",
+      "public_path": "/alta-temporada/passeios/",
+      "summary": "Organiza o atendimento de turistas interessados em escunas, lanchas, mergulhos e quadriciclos, mantém a disponibilidade sempre alinhada com a maré e garante que apenas vagas com pagamento validado entrem na lista de embarque.",
+      "key_benefits": [
+        "Respostas rápidas no pico da alta temporada sem deixar turistas esperando.",
+        "Proteção contra comprovantes duvidosos antes de liberar lugares no embarque.",
+        "Ajuste rápido de disponibilidade pela própria equipe quando o tempo ou a maré mudam."
+      ],
+      "whatsapp_prefill": "Olá, IArretada! Gostaria de conhecer o Maré Certa para passeios e escunas na Costa do Descobrimento."
+    },
+    {
+      "id": "rota-pontual",
+      "name": "Rota Pontual",
+      "category": "Transfers de aeroporto e vans",
+      "public_path": "/alta-temporada/transfers/",
+      "summary": "Reúne número do voo, horário de pouso, destino, número de passageiros e bagagens antes de confirmar o transporte, indicando o veículo adequado e protegendo a escala de motoristas contra improviso.",
+      "key_benefits": [
+        "Coleta obrigatória dos dados do voo para acompanhar pousos diurnos e noturnos.",
+        "Escolha correta entre carro executivo e van conforme pessoas e malas.",
+        "Escala confirmada somente após validação oficial do pagamento."
+      ],
+      "whatsapp_prefill": "Olá, IArretada! Gostaria de conhecer o Rota Pontual para transfers de aeroporto e vans na Costa do Descobrimento."
+    },
+    {
+      "id": "altar-a-brisa",
+      "name": "Altar à Brisa",
+      "category": "Assessorias de casamento na praia",
+      "public_path": "/alta-temporada/casamentos/",
+      "summary": "Acolhe casais interessados em casar na praia em qualquer horário, organiza o formato da celebração e conduz a confirmação de presença dos convidados com delicadeza, respeito e opção imediata de saída.",
+      "key_benefits": [
+        "Atendimento acolhedor aos noivos mesmo fora do horário comercial.",
+        "Confirmação de presença organizada por porte do evento e preferências dos convidados.",
+        "Respeito total à privacidade e à escolha de quem preferir não receber novos lembretes."
+      ],
+      "whatsapp_prefill": "Olá, IArretada! Gostaria de conhecer o Altar à Brisa para minha assessoria de casamentos na praia."
+    },
+    {
+      "id": "fala-costa",
+      "name": "Fala Costa",
+      "category": "Atendimento bilíngue em português, inglês e espanhol",
+      "public_path": "/alta-temporada/bilingue/",
+      "summary": "Atende turistas brasileiros e estrangeiros de forma natural em português, inglês e espanhol, mantendo transparência de moeda local e entregando todos os pedidos resumidos em português para a equipe da casa.",
+      "key_benefits": [
+        "Conversa fluida em português, inglês e espanhol sem depender de tradutor manual.",
+        "Resumo operacional entregue sempre em português claro para recepção e balcão.",
+        "Passagem suave para atendimento humano sempre que o visitante precisar de atenção especial."
+      ],
+      "whatsapp_prefill": "Olá, IArretada! Gostaria de conhecer o Fala Costa para atendimento bilíngue no meu negócio."
+    }
+  ],
+  "faq": [
+    {
+      "question": "O que é o programa IArretada na Alta Temporada?",
+      "answer": "É a linha de soluções da IArretada criada especialmente para negócios turísticos da Costa do Descobrimento atenderem com agilidade, organização e calor humano nos meses de maior movimento: Maré Certa, Rota Pontual, Altar à Brisa e Fala Costa."
+    },
+    {
+      "question": "Quais destinos da região são atendidos?",
+      "answer": "Todas as soluções da linha Alta Temporada atendem Porto Seguro, Coroa Vermelha, Santa Cruz Cabrália, Arraial d'Ajuda, Trancoso e Caraíva."
+    },
+    {
+      "question": "Quanto custa para contratar ou implantar?",
+      "answer": "Montamos a proposta conforme a rotina e o volume do seu negócio. Posso te conectar agora com nossa equipe no WhatsApp levando o seu destino e a solução que chamou sua atenção para conversarmos sem compromisso."
+    },
+    {
+      "question": "Minha equipe precisa entender de tecnologia para usar?",
+      "answer": "Não precisa. Tudo é entregue com treinamento em português simples, apostila pronta para consulta ou impressão e acompanhamento próximo da nossa equipe das 08h às 20h."
+    },
+    {
+      "question": "O atendimento substitui a minha equipe humana?",
+      "answer": "De jeito nenhum. Ele cuida das dúvidas repetitivas e da organização inicial para que sua equipe tenha tempo de acolher melhor cada cliente e assumir a conversa sempre que houver uma necessidade especial."
+    }
+  ]
+}

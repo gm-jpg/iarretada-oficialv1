@@ -1,0 +1,331 @@
+/* IArretada na Alta Temporada — Coastal Editorial Public Pages */
+:root {
+  --surface: #f6f2ea;
+  --surface-deep: #ede6da;
+  --ink: #102a36;
+  --ink-soft: #3b5561;
+  --accent: #0f5c66;
+  --accent-secondary: #c85a3a;
+  --glass: rgba(255, 252, 246, 0.76);
+  --border: rgba(16, 42, 54, 0.13);
+}
+
+body[data-app="mare-certa"] {
+  --surface: #f6f2ea;
+  --surface-deep: #ede6da;
+  --ink: #102a36;
+  --ink-soft: #3b5561;
+  --accent: #0f5c66;
+  --accent-secondary: #c85a3a;
+}
+
+body[data-app="rota-pontual"] {
+  --surface: #f5f3ee;
+  --surface-deep: #eae5da;
+  --ink: #102a36;
+  --ink-soft: #435761;
+  --accent: #b87a28;
+  --accent-secondary: #8c5a18;
+}
+
+body[data-app="altar-a-brisa"] {
+  --surface: #f8f4ee;
+  --surface-deep: #efe7dc;
+  --ink: #1e2d27;
+  --ink-soft: #4a5c54;
+  --accent: #2f5a4c;
+  --accent-secondary: #b5654d;
+  --border: rgba(30, 45, 39, 0.15);
+}
+
+body[data-app="fala-costa"] {
+  --surface: #f7f5f0;
+  --surface-deep: #ece8df;
+  --ink: #102a36;
+  --ink-soft: #425669;
+  --accent: #1e3a5f;
+  --accent-secondary: #c28b38;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, var(--surface) 0%, var(--surface-deep) 100%);
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
+  font-variant-numeric: tabular-nums;
+}
+
+.at-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(255, 252, 246, 0.86);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
+
+.at-header-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.at-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+
+.at-brand-badge {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.at-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.at-nav a {
+  text-decoration: none;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.at-nav a:hover,
+.at-nav a[aria-current="page"] {
+  color: var(--accent);
+  border-color: var(--border);
+  background: #ffffff;
+}
+
+.at-main {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 34px 20px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.at-hero {
+  background: var(--glass);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.at-eyebrow {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-secondary);
+}
+
+.at-hero h1 {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+  line-height: 1.06;
+  color: var(--ink);
+}
+
+.at-hero-lead {
+  margin: 0;
+  font-size: 1.04rem;
+  color: var(--ink-soft);
+  max-width: 740px;
+}
+
+.at-voice-pill {
+  align-self: flex-start;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.at-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.at-card {
+  background: var(--glass);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.at-card h2,
+.at-card h3 {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  color: var(--ink);
+}
+
+.at-card h2 {
+  font-size: 1.85rem;
+}
+
+.at-card h3 {
+  font-size: 1.42rem;
+}
+
+.at-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.at-districts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.at-district-chip {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.at-cta-card {
+  background: var(--glass);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--accent);
+  border-radius: 18px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.at-cta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.at-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.at-field select,
+.at-field input {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.at-cta-btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+
+.at-cta-btn:hover {
+  opacity: 0.92;
+}
+
+.at-footer {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 20px 20px 40px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.powered-by-iarretada {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  color: inherit;
+  font-size: 0.76rem;
+  opacity: 0.68;
+}
+
+.powered-by-iarretada:hover {
+  opacity: 0.95;
+}
+
+.powered-by-logo {
+  height: 15px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}

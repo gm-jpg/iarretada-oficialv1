@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fala Costa — IArretada na Alta Temporada | Atendimento Bilíngue PT/EN/ES</title>
+  <meta
+    name="description"
+    content="Fala Costa da IArretada na Alta Temporada: acolhimento natural em português, inglês e espanhol para pousadas, restaurantes e receptivos na Costa do Descobrimento."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../alta-temporada.css" />
+</head>
+<body data-app="fala-costa">
+  <header class="at-header">
+    <div class="at-header-inner">
+      <a class="at-brand" href="https://iarretada.com.br" target="_blank" rel="noopener noreferrer">
+        <span>IArretada na Alta Temporada</span>
+        <span class="at-brand-badge">Fala Costa</span>
+      </a>
+      <nav class="at-nav" aria-label="Soluções Alta Temporada">
+        <a href="/alta-temporada/passeios/">Maré Certa</a>
+        <a href="/alta-temporada/transfers/">Rota Pontual</a>
+        <a href="/alta-temporada/casamentos/">Altar à Brisa</a>
+        <a href="/alta-temporada/bilingue/" aria-current="page">Fala Costa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="at-main">
+    <section class="at-hero">
+      <p class="at-eyebrow">IArretada na Alta Temporada · Atendimento Bilíngue PT / EN / ES</p>
+      <h1>Fala Costa: receba turistas do mundo inteiro no idioma deles, com sua operação em português.</h1>
+      <p class="at-hero-lead">
+        Visitantes da Argentina, Chile, Europa e Estados Unidos escolhem quem responde rápido e com clareza. O Fala
+        Costa conversa naturalmente em português, inglês e espanhol, apresenta informações transparentes na moeda
+        local e entrega tudo organizado em português para sua equipe atender sem barreira de idioma.
+      </p>
+      <span class="at-voice-pill">Moderna na tecnologia. Próxima na conversa.</span>
+    </section>
+
+    <section class="at-grid-3" aria-label="Principais benefícios do Fala Costa">
+      <article class="at-card">
+        <h3>Hospitalidade natural em três idiomas</h3>
+        <p>
+          O viajante escreve em espanhol ou inglês e recebe uma conversa acolhedora no mesmo idioma, sem respostas
+          engessadas de tradutor automático e sem depender de um atendente bilíngue em cada turno.
+        </p>
+      </article>
+      <article class="at-card">
+        <h3>Sua equipe lê tudo em português</h3>
+        <p>
+          Mesmo quando o turista pergunta em outro idioma, o resumo do pedido, preferências e dúvidas chegam em
+          português claro para a recepção, balcão ou gerência assumirem com facilidade.
+        </p>
+      </article>
+      <article class="at-card">
+        <h3>Transparência de moeda e passagem humana</h3>
+        <p>
+          Todas as informações seguem a tabela oficial do seu negócio em moeda brasileira com aviso transparente de
+          câmbio, e casos especiais passam suavemente para a sua equipe humana.
+        </p>
+      </article>
+    </section>
+
+    <section class="at-card">
+      <h2>Ideal para negócios turísticos nos seis destinos da costa</h2>
+      <p>
+        Perfeito para pousadas, restaurantes, barracas de praia, agências e experiências que querem transformar
+        mensagens internacionais em clientes encantados, com suporte dedicado das 08h às 20h.
+      </p>
+      <div class="at-districts" aria-label="Destinos atendidos">
+        <span class="at-district-chip">Porto Seguro</span>
+        <span class="at-district-chip">Coroa Vermelha</span>
+        <span class="at-district-chip">Santa Cruz Cabrália</span>
+        <span class="at-district-chip">Arraial d'Ajuda</span>
+        <span class="at-district-chip">Trancoso</span>
+        <span class="at-district-chip">Caraíva</span>
+      </div>
+    </section>
+
+    <section class="at-cta-card" aria-label="Conversar sobre o Fala Costa no WhatsApp">
+      <h2>Quer receber turistas estrangeiros com a mesma simpatia do atendimento presencial?</h2>
+      <p style="margin:0;color:var(--ink-soft);">
+        Conte onde fica o seu negócio e qual é o seu segmento. Nossa equipe continua a conversa no WhatsApp já
+        sabendo exatamente como ajudar você.
+      </p>
+      <div class="at-cta-grid">
+        <label class="at-field">
+          Localização do negócio
+          <select id="ctx-district">
+            <option value="Arraial d'Ajuda">Arraial d'Ajuda</option>
+            <option value="Porto Seguro">Porto Seguro</option>
+            <option value="Trancoso">Trancoso</option>
+            <option value="Caraíva">Caraíva</option>
+            <option value="Coroa Vermelha">Coroa Vermelha</option>
+            <option value="Santa Cruz Cabrália">Santa Cruz Cabrália</option>
+          </select>
+        </label>
+        <label class="at-field">
+          Tipo de estabelecimento
+          <input id="ctx-op" type="text" placeholder="Ex.: Pousada, restaurante, receptivo, beach club..." />
+        </label>
+      </div>
+      <a
+        id="wa-cta"
+        class="at-cta-btn"
+        href="https://wa.me/5573999313401"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Conversar com a IArretada no WhatsApp →
+      </a>
+    </section>
+  </main>
+
+  <footer class="at-footer">
+    <span>IArretada na Alta Temporada · Fala Costa · Suporte 08h às 20h</span>
+    <a
+      class="powered-by-iarretada"
+      href="https://iarretada.com.br"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Powered by IArretada"
+    >
+      <span>Powered by</span>
+      <img src="../assets/brand/iarretada-logo.png" alt="IArretada" class="powered-by-logo" height="15" />
+    </a>
+  </footer>
+
+  <script>
+    (function () {
+      var districtEl = document.getElementById("ctx-district");
+      var opEl = document.getElementById("ctx-op");
+      var ctaEl = document.getElementById("wa-cta");
+      function syncLink() {
+        var district = districtEl ? districtEl.value : "Arraial d'Ajuda";
+        var op = opEl && opEl.value.trim() ? opEl.value.trim() : "atendimento a turistas";
+        var msg =
+          "Olá, IArretada! Tenho interesse no Fala Costa (Alta Temporada). " +
+          "Meu negócio fica em " + district + " (" + op + ") e quero saber como atender em português, inglês e espanhol.";
+        if (ctaEl) {
+          ctaEl.href = "https://wa.me/5573999313401?text=" + encodeURIComponent(msg);
+        }
+      }
+      if (districtEl) districtEl.addEventListener("change", syncLink);
+      if (opEl) opEl.addEventListener("input", syncLink);
+      syncLink();
+    })();
+  </script>
+</body>
+</html>

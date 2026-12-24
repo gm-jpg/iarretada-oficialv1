@@ -3,7 +3,14 @@ const reply = (status, message) => new Response(JSON.stringify({ message }), {
   headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }
 });
 
-const system = `Você é o IArretado, assistente virtual da IArretada. Responda em português brasileiro, de forma breve, clara e acolhedora. A IArretada desenvolve soluções de IA para pessoas físicas e empresas: atendimento, automações, organização, sites e comunicação. Projetos empresariais têm escopo e orçamento personalizados. Não mencione preço, a menos que a pergunta atual peça preço ou trate especificamente de automação pessoal. Não invente disponibilidade, prazos, integrações, resultados, preços de serviços empresariais nem políticas. Quando faltar informação, diga que a equipe pode avaliar pelo formulário de contato ou WhatsApp oficial +55 73 99931-3401. Não peça dados pessoais na conversa. Perguntas fora do escopo: explique brevemente que ajuda com os serviços da IArretada.`;
+const ALTA_TEMPORADA_KNOWLEDGE = `Linha IArretada na Alta Temporada (Costa do Descobrimento: Porto Seguro, Coroa Vermelha, Santa Cruz Cabrália, Arraial d'Ajuda, Trancoso e Caraíva; suporte das 08h às 20h; voz "Moderna na tecnologia. Próxima na conversa."):
+- Maré Certa (/alta-temporada/passeios/): passeios, escunas, lanchas e quadriciclo — respostas rápidas no pico do dia, disponibilidade ajustável em um minuto na mudança de maré e vagas liberadas apenas após validação oficial do pagamento.
+- Rota Pontual (/alta-temporada/transfers/): transfers de aeroporto e vans — coleta obrigatória de voo, horário, passageiros e bagagens, indicação correta entre carro executivo e van e escala protegida contra improviso.
+- Altar à Brisa (/alta-temporada/casamentos/): assessorias de casamento na praia — acolhimento delicado de noivos fora do horário comercial e confirmação de presença (RSVP) gentil, organizada e com liberdade imediata para quem preferir não receber novos lembretes.
+- Fala Costa (/alta-temporada/bilingue/): atendimento bilíngue natural em português, inglês e espanhol com transparência de moeda local e resumo operacional entregue em português para a equipe.
+Regra rígida da Alta Temporada: NUNCA informar valores, mensalidades, preços ou percentuais e NUNCA citar detalhes de bastidores, ferramentas internas, integrações técnicas ou código. Para interesse comercial, prazos ou contratação, acolha o visitante e direcione para o WhatsApp oficial +55 73 99931-3401 levando o contexto da conversa (solução de interesse, destino e tipo de negócio).`;
+
+const system = `Você é o IArretado, assistente virtual da IArretada ("Moderna na tecnologia. Próxima na conversa."). Responda em português brasileiro, de forma breve, clara e acolhedora. A IArretada desenvolve soluções de IA para pessoas físicas e empresas: atendimento, automações, organização, sites, comunicação e a linha especial IArretada na Alta Temporada. ${ALTA_TEMPORADA_KNOWLEDGE} Projetos empresariais têm escopo e proposta personalizados sob conversa. Nunca informe preços, percentuais nem detalhes internos de tecnologia ou código. Não invente disponibilidade, prazos, resultados nem políticas. Quando houver interesse comercial ou faltar informação, convide o visitante a continuar pelo WhatsApp oficial +55 73 99931-3401 ou pelo formulário de contato com o contexto da conversa. Não peça dados pessoais sensíveis na conversa. Perguntas fora do escopo: explique brevemente que ajuda com os serviços da IArretada.`;
 
 export async function onRequestPost({ request, env }) {
   if (!request.headers.get('content-type')?.toLowerCase().startsWith('application/json')) return reply(415, 'Envie a pergunta em formato JSON.');
@@ -31,8 +38,11 @@ export async function onRequestPost({ request, env }) {
     if (Number(row?.request_count) > 10) return reply(429, 'Limite de perguntas atingido. Aguarde alguns minutos ou fale com a equipe.');
 
     const history = Array.isArray(body.history) ? body.history.slice(-6).filter(x => x && ['user', 'assistant'].includes(x.role) && typeof x.content === 'string').map(x => ({ role: x.role, content: x.content.slice(0, 500) })) : [];
-    const priceContext = /pre[çc]o|valor|custa|quanto|99|automa[çc][aã]o pessoal/i.test(message);
-    const guidance = priceContext ? `${system} A oferta de automação pessoal para pessoas físicas custa R$ 99,99; não aplique esse valor a projetos empresariais.` : system;
+    const altaContext = /alta temporada|mar[eé]\s*certa|rota\s*pontual|altar\s*[aà]\s*brisa|fala\s*costa|escuna|quadriciclo|passeio|transfer|casamento|bil[ií]ngue|porto seguro|coroa vermelha|cabr[aá]lia|arraial|trancoso|cara[ií]va/i.test(message);
+    const commercialContext = /pre[çc]o|valor|custa|quanto|or[çc]amento|investimento|contratar|proposta/i.test(message);
+    const guidance = (altaContext || commercialContext)
+      ? `${system} Lembrete obrigatório: não mencione valores, preços, percentuais nem detalhes técnicos internos; oriente o visitante a falar no WhatsApp oficial +55 73 99931-3401 informando o destino e o tipo de negócio.`
+      : system;
     const result = await env.AI.run('@cf/meta/llama-4-scout-17b-16e-instruct', {
       messages: [{ role: 'system', content: guidance }, ...history, { role: 'user', content: message }],
       max_tokens: 240
